@@ -1,0 +1,12 @@
+{
+  "name": "Şeker Patlaması",
+  "short_name": "Şeker",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#12001f",
+  "theme_color": "#12001f",
+  "lang": "tr",
+  "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}]
+}

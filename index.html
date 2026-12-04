@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#12001f">
+  <title>Şeker Patlaması</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="game.js"></script>
+</head>
+<body>
+  <main id="stage">
+    <div id="bulbs-top" class="bulbs" aria-hidden="true"></div>
+    <section id="scr-menu" class="screen active">
+      <h1>Şeker Patlaması</h1>
+      <p>Rekor <strong id="m-rekor">0</strong></p>
+      <button id="b-oyna">OYNA</button>
+      <button id="b-nasil">NASIL OYNANIR</button>
+      <button id="b-ayar">AYARLAR</button>
+    </section>
+    <section id="scr-game" class="screen">
+      <div class="hud">
+        <div>SKOR <strong id="h-skor">0</strong></div>
+        <div>HAMLE <strong id="h-hamle">0</strong></div>
+        <div>HEDEF <strong id="h-hedef">0</strong></div>
+        <div>SEVİYE <strong id="h-seviye">1</strong></div>
+        <button id="b-durdur" aria-label="Duraklat">Ⅱ</button>
+      </div>
+      <div class="progress"><div id="h-bar"></div></div>
+      <div id="boardWrap"><canvas id="board" aria-label="8'e 8 şeker tahtası"></canvas></div>
+    </section>
+    <section id="scr-ayar" class="screen">
+      <h2>Ayarlar</h2>
+      <label>Müzik <input id="s-musik" type="range" min="0" max="1" step=".05"></label>
+      <label>Efekt <input id="s-efekt" type="range" min="0" max="1" step=".05"></label>
+      <label>Sarsıntı <input id="s-sarsinti" type="checkbox"></label>
+      <label>Kocaman yazılar <input id="s-kocaman" type="checkbox"></label>
+      <label>Parçacık <select id="s-parcacik"><option value="az">Az</option><option value="orta">Orta</option><option value="cok">Çok</option></select></label>
+      <label>Zorluk <select id="s-zorluk"><option value="kolay">Kolay</option><option value="normal">Normal</option><option value="zor">Zor</option></select></label>
+      <button id="s-sifirla">REKORU SIFIRLA</button>
+      <output id="s-durum" aria-live="polite"></output>
+      <button id="s-geri">GERİ</button>
+    </section>
+    <section id="scr-nasil" class="screen">
+      <h2>Nasıl oynanır?</h2>
+      <p>Bir şekeri komşusuna kaydır veya iki komşu şekere sırayla dokun. Aynı renkte en az üç şekeri yatay ya da dikey sırala.</p>
+      <p>Zincirleme patlamalar ve dört veya daha uzun sıralar ek puan getirir. Hamlelerin tükenmeden hedefe ulaş.</p>
+      <button id="n-geri">GERİ</button>
+    </section>
+    <div id="bulbs-bot" class="bulbs" aria-hidden="true"></div>
+  </main>
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <div id="banner" aria-hidden="true"><div id="banner-txt"></div></div>
+  <div id="modal" class="hidden" role="dialog" aria-modal="true" aria-labelledby="m-title">
+    <div class="dialog"><h2 id="m-title"></h2><p id="m-body"></p><div id="m-btns"></div></div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="bg"><stop stop-color="#54276d"/><stop offset="1" stop-color="#12001f"/></radialGradient>
+    <linearGradient id="shine" x2="0%" y2="100%">
+      <stop stop-color="white" stop-opacity=".85"/><stop offset=".48" stop-color="white" stop-opacity=".08"/><stop offset="1" stop-color="#12001f" stop-opacity=".45"/>
+    </linearGradient>
+    <circle id="candy" r="52"/>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h512v512H0z"/>
+  <circle cx="256" cy="256" r="190" fill="none" stroke="#f4be5c" stroke-width="10"/>
+  <g stroke="#fff4e5" stroke-opacity=".62" stroke-width="3">
+    <use href="#candy" x="256" y="146" fill="#42caff"/>
+    <use href="#candy" x="366" y="256" fill="#ffd34c"/>
+    <use href="#candy" x="256" y="366" fill="#ff5274"/>
+    <use href="#candy" x="146" y="256" fill="#63e77c"/>
+  </g>
+  <g fill="url(#shine)">
+    <use href="#candy" x="256" y="146"/><use href="#candy" x="366" y="256"/>
+    <use href="#candy" x="256" y="366"/><use href="#candy" x="146" y="256"/>
+  </g>
+</svg>
